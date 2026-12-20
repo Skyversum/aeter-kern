@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = ["aeter-kern", "aeter-siegel"]
+
+# Die Verschluesselung laeuft auch im Testbau mit voller Optimierung,
+# sonst dauert die Argon2-Ableitung in den Tests mehrere Sekunden.
+[profile.dev.package.aeter-siegel]
+opt-level = 3
+[profile.dev.package.aeter-kern]
+opt-level = 3

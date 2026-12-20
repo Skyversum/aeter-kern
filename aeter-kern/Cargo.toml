@@ -1,0 +1,27 @@
+[package]
+name = "aeter-kern"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Der offene Verschluesselungskern von AETER: Tresorschluessel, Schluesselableitung aus dem Kennwort (Argon2id), Ver- und Entschluesseln (ChaCha20-Poly1305), Wiederherstellungsschluessel und Schluesselteilung (Shamir)"
+readme = "README.md"
+
+[lib]
+name = "aeter_kern"
+path = "src/lib.rs"
+
+# Dieselben Fassungen wie in AETER selbst. Dass sich
+# beim Aktualisieren nichts am Ergebnis aendert, halten die festen
+# Pruefvektoren in `src/pruefvektoren.rs` fest.
+[dependencies]
+aeter-siegel = { path = "../aeter-siegel" }
+argon2 = { version = "0.5", features = ["zeroize"] }
+base64 = "0.21"
+hex = "0.4"
+rand_core = { version = "0.6", features = ["std"] }
+sha2 = "0.10"
+zeroize = "1.9.2"
+
+[dev-dependencies]
+chacha20poly1305 = "0.10"

@@ -1,0 +1,14 @@
+[package]
+name = "aeter-siegel"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "ChaCha20-Poly1305 fuer AETER als eigene Kiste - damit die Verschluesselung immer mit voller Optimierung uebersetzt wird"
+
+[lib]
+name = "aeter_siegel"
+path = "src/lib.rs"
+
+[dependencies]
+chacha20poly1305 = "0.10"
