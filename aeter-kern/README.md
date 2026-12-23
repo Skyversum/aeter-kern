@@ -3,6 +3,9 @@
 Der Verschlüsselungskern von **AETER**, offen zum Nachprüfen. Lizenz: MIT
 (siehe `LICENSE`).
 
+Dieser Code entstand mit Unterstützung von KI. Soweit daran Rechte
+bestehen, gilt die MIT-Lizenz.
+
 AETER ist ein Programm für Windows, in dem du deine Dokumente,
 Gesundheitsdaten, Passwörter und Notizen ordnest – für dich allein oder für
 die ganze Familie. Alles liegt verschlüsselt auf deinem eigenen PC, ohne

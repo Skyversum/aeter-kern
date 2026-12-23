@@ -30,3 +30,6 @@ Arndt@Groman.de.
 ## Lizenz
 
 MIT – siehe [LICENSE](LICENSE).
+
+Dieser Code entstand mit Unterstützung von KI. Soweit daran Rechte bestehen,
+gilt die MIT-Lizenz.
